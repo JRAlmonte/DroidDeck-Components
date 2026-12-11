@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "category": "retroarch-cores",
+  "release": "retroarch-cores-2026-12-10",
+  "name": "RetroArch cores (aarch64)",
+  "note": "libretro cores Ubuntu does not package for aarch64, installed by droiddeck-emulators beside RetroArch when the RetroArch card's Get is pressed; that script pins each zip's sha256 itself. Unmodified copies of the libretro buildbot's aarch64 Linux nightly of 2026-12-10. The buildbot replaces that nightly under the same name, so the upstream links no longer serve these files; they are mirrored from JRAlmonte/DroidDeck's release of the same tag.",
+  "packages": [
+    {
+      "id": "fbneo",
+      "name": "FinalBurn Neo",
+      "system": "Arcade, Neo Geo",
+      "license": "FinalBurn Neo license (non-commercial)",
+      "url": "https://github.com/Droid-Deck/DroidDeck-Components/releases/download/retroarch-cores-2026-12-10/fbneo_libretro.so.zip",
+      "sha256": "76ebe5796469ce2fb67db282ae8c44f4893db4111d7886acafa6453c3066baee",
+      "size": 21667990,
+      "upstream": "https://buildbot.libretro.com/nightly/linux/aarch64/latest/fbneo_libretro.so.zip"
+    },
+    {
+      "id": "stella",
+      "name": "Stella",
+      "system": "Atari 2600",
+      "license": "GPL-2.0",
+      "url": "https://github.com/Droid-Deck/DroidDeck-Components/releases/download/retroarch-cores-2026-12-10/stella_libretro.so.zip",
+      "sha256": "ab00a17106fe34bc25294257b27776673ab9323d477a2607caf0eb17b8c4959e",
+      "size": 1960647,
+      "upstream": "https://buildbot.libretro.com/nightly/linux/aarch64/latest/stella_libretro.so.zip"
+    },
+    {
+      "id": "prosystem",
+      "name": "ProSystem",
+      "system": "Atari 7800",
+      "license": "GPL-2.0",
+      "url": "https://github.com/Droid-Deck/DroidDeck-Components/releases/download/retroarch-cores-2026-12-10/prosystem_libretro.so.zip",
+      "sha256": "23af653d323db22f9bf846bb7dedfb08f204c4ff7ef1c913cc6d3f64b21dd6d7",
+      "size": 57475,
+      "upstream": "https://buildbot.libretro.com/nightly/linux/aarch64/latest/prosystem_libretro.so.zip"
+    },
+    {
+      "id": "atari800",
+      "name": "Atari800",
+      "system": "Atari 800 / 5200",
+      "license": "GPL-2.0",
+      "url": "https://github.com/Droid-Deck/DroidDeck-Components/releases/download/retroarch-cores-2026-12-10/atari800_libretro.so.zip",
+      "sha256": "6a4501c6bdad85ffc70f1ae245ba689f6c6a8209d67c67aacf82c791ac85e0ca",
+      "size": 361717,
+      "upstream": "https://buildbot.libretro.com/nightly/linux/aarch64/latest/atari800_libretro.so.zip"
+    },
+    {
+      "id": "virtualjaguar",
+      "name": "Virtual Jaguar",
+      "system": "Atari Jaguar",
+      "license": "GPL-3.0",
+      "url": "https://github.com/Droid-Deck/DroidDeck-Components/releases/download/retroarch-cores-2026-12-10/virtualjaguar_libretro.so.zip",
+      "sha256": "5a80e11e05068cb35e7fb9584a833d70b4300bacce06725a413cc4a01b6cb409",
+      "size": 909949,
+      "upstream": "https://buildbot.libretro.com/nightly/linux/aarch64/latest/virtualjaguar_libretro.so.zip"
+    },
+    {
+      "id": "mednafen_saturn",
+      "name": "Beetle Saturn",
+      "system": "Sega Saturn",
+      "license": "GPL-2.0",
+      "url": "https://github.com/Droid-Deck/DroidDeck-Components/releases/download/retroarch-cores-2026-12-10/mednafen_saturn_libretro.so.zip",
+      "sha256": "5b4daa5e8675757e4d3a85cdfeb14b7caa3029bbd58898c62f616069378da58c",
+      "size": 1729593,
+      "upstream": "https://buildbot.libretro.com/nightly/linux/aarch64/latest/mednafen_saturn_libretro.so.zip"
+    },
+    {
+      "id": "mupen64plus_next",
+      "name": "Mupen64Plus-Next",
+      "system": "Nintendo 64",
+      "license": "GPL-2.0",
+      "url": "https://github.com/Droid-Deck/DroidDeck-Components/releases/download/retroarch-cores-2026-12-10/mupen64plus_next_libretro.so.zip",
+      "sha256": "c2175bbfee709b50222d9e5bb3305fd8319164e636a082287fd8b1c849595b9e",
+      "size": 2583126,
+      "upstream": "https://buildbot.libretro.com/nightly/linux/aarch64/latest/mupen64plus_next_libretro.so.zip"
+    },
+    {
+      "id": "melondsds",
+      "name": "melonDS DS",
+      "system": "Nintendo DS",
+      "license": "GPL-3.0",
+      "url": "https://github.com/Droid-Deck/DroidDeck-Components/releases/download/retroarch-cores-2026-12-10/melondsds_libretro.so.zip",
+      "sha256": "e10755681a75a9e158ff2d682c7f1bcd572604ce2b5d63221a11bf0354541b96",
+      "size": 1912212,
+      "upstream": "https://buildbot.libretro.com/nightly/linux/aarch64/latest/melondsds_libretro.so.zip"
+    },
+    {
+      "id": "picodrive",
+      "name": "PicoDrive",
+      "system": "Sega 32X",
+      "license": "PicoDrive license (non-commercial)",
+      "url": "https://github.com/Droid-Deck/DroidDeck-Components/releases/download/retroarch-cores-2026-12-10/picodrive_libretro.so.zip",
+      "sha256": "31d2e79963d48540542015d303f592fb29337556049fb16f28cea07ceb1eb887",
+      "size": 813108,
+      "upstream": "https://buildbot.libretro.com/nightly/linux/aarch64/latest/picodrive_libretro.so.zip"
+    },
+    {
+      "id": "handy",
+      "name": "Handy",
+      "system": "Atari Lynx",
+      "license": "Zlib",
+      "url": "https://github.com/Droid-Deck/DroidDeck-Components/releases/download/retroarch-cores-2026-12-10/handy_libretro.so.zip",
+      "sha256": "f13aa52ec63ad51417537b947dc93a9c560d74ca6cc12dfb5520e31abbb42b89",
+      "size": 101395,
+      "upstream": "https://buildbot.libretro.com/nightly/linux/aarch64/latest/handy_libretro.so.zip"
+    },
+    {
+      "id": "fmsx",
+      "name": "fMSX",
+      "system": "MSX",
+      "license": "fMSX license (non-commercial)",
+      "url": "https://github.com/Droid-Deck/DroidDeck-Components/releases/download/retroarch-cores-2026-12-10/fmsx_libretro.so.zip",
+      "sha256": "994d8a76e9a5478f8ae007fd4eac875abb746d8dc8d1b51e9db89f3f7e07c4bb",
+      "size": 110962,
+      "upstream": "https://buildbot.libretro.com/nightly/linux/aarch64/latest/fmsx_libretro.so.zip"
+    }
+  ]
+}
