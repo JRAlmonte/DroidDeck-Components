@@ -85,8 +85,8 @@ components), `desktop.json` (desktop and emulator packages), `linuxfs.json` (the
 `steam-seed.json` (the Steam seed). `fex.json` records the FEX build x86 programs run on (the app follows it
 and installs it in every session) and `fex-rootfs.json` the x86-64 system it runs in (FEX-Emu's Ubuntu 24.04
 rootfs, whose sha256 `droiddeck-steam-x64` pins). `retroarch-cores.json` lists the libretro cores Ubuntu
-does not package for aarch64, which `droiddeck-emulators` installs beside RetroArch and pins by sha256 itself;
-`mirror-release.yml` checks them against it. Every file they point at lives on a
+does not package for aarch64, which `droiddeck-emulators` installs beside RetroArch and pins by sha256 itself, and their
+licence texts; `mirror-release.yml` checks them against it. Every file they point at lives on a
 release here, produced by a workflow in `.github/workflows/`:
 `mirror-release.yml` brings an existing release in with every
 asset checked against the catalog (and leaves `SHA256SUMS` + `MIRROR.md` naming the run),

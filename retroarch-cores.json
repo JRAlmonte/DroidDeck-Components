@@ -114,6 +114,14 @@
       "sha256": "994d8a76e9a5478f8ae007fd4eac875abb746d8dc8d1b51e9db89f3f7e07c4bb",
       "size": 110962,
       "upstream": "https://buildbot.libretro.com/nightly/linux/aarch64/latest/fmsx_libretro.so.zip"
+    },
+    {
+      "id": "licenses",
+      "kind": "licenses",
+      "name": "Licences of the cores above, verbatim from each source repository",
+      "url": "https://github.com/Droid-Deck/DroidDeck-Components/releases/download/retroarch-cores-2026-12-10/retroarch-cores-LICENSES.txt",
+      "sha256": "b565b165c66eec916e022ada7b2b1274e31dd1c1f35971e00083e6e0e2baafa8",
+      "size": 178985
     }
   ]
 }
