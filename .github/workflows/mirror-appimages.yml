@@ -141,5 +141,39 @@ jobs:
           geartowns_libretro.so https://buildbot.libretro.com/nightly/linux/aarch64/latest/geartowns_libretro.so.zip
           b2_libretro.so https://buildbot.libretro.com/nightly/linux/aarch64/latest/b2_libretro.so.zip
           retro8_libretro.so https://buildbot.libretro.com/nightly/linux/aarch64/latest/retro8_libretro.so.zip
+          fixgb_libretro.so https://buildbot.libretro.com/nightly/linux/aarch64/latest/fixgb_libretro.so.zip
+          fixgb_libretro.license https://raw.githubusercontent.com/libretro/fixGB/c7865087b8c8126b8bc60fddb75b20efad992458/LICENSE?name=.txt
+          fixnes_libretro.so https://buildbot.libretro.com/nightly/linux/aarch64/latest/fixnes_libretro.so.zip
+          fixnes_libretro.license https://raw.githubusercontent.com/libretro/fixNES/72af6c6fd9d3b6c23d334ba7385b6a09225f2276/LICENSE?name=.txt
+          skyemu_libretro.so https://buildbot.libretro.com/nightly/linux/aarch64/latest/skyemu_libretro.so.zip
+          skyemu_libretro.license https://raw.githubusercontent.com/skylersaleh/SkyEmu/e339dc73ef72f2a941c2d75b288ef90c47ecbcbf/LICENSE?name=.txt
+          boytacean_libretro.so https://buildbot.libretro.com/nightly/linux/aarch64/latest/boytacean_libretro.so.zip
+          boytacean_libretro.license https://raw.githubusercontent.com/joamag/boytacean/1a9b8e4fd33d6e823888409195ee08c24f56730f/LICENSE?name=.txt
+          jollycv_libretro.so https://buildbot.libretro.com/nightly/linux/aarch64/latest/jollycv_libretro.so.zip
+          jollycv_libretro.license https://raw.githubusercontent.com/libretro/jollycv/2790d59c7194d29e83f8603ffd7e9da17f11575e/LICENSE?name=.txt
+          geolith_libretro.so https://buildbot.libretro.com/nightly/linux/aarch64/latest/geolith_libretro.so.zip
+          geolith_libretro.license https://raw.githubusercontent.com/libretro/geolith-libretro/b165a0dfbfcb3b048f6da3f61cbeab2cc57f9a43/LICENSE?name=.txt
+          o2em_libretro.so https://buildbot.libretro.com/nightly/linux/aarch64/latest/o2em_libretro.so.zip
+          o2em_libretro.license https://raw.githubusercontent.com/libretro/libretro-o2em/14629e951febf3ff15d3ecb47cc8b4d010e8f535/COPYING?name=.txt
+          cubspielecom_libretro.so https://buildbot.libretro.com/nightly/linux/aarch64/latest/cubspielecom_libretro.so.zip
+          cubspielecom_libretro.license https://raw.githubusercontent.com/ONLYUSEmeFEET/cubspielecom-libretro/1e689d88ed0df49c1fda38a43dd2c415d5dc4b57/LICENSE?name=.txt
+          sameduck_libretro.so https://buildbot.libretro.com/nightly/linux/aarch64/latest/sameduck_libretro.so.zip
+          sameduck_libretro.license https://raw.githubusercontent.com/libretro/sameduck/040e19c379f00dae10afe0eb0c1b2b019b985bbe/LICENSE?name=.txt
+          np2kai_libretro.so https://buildbot.libretro.com/nightly/linux/aarch64/latest/np2kai_libretro.so.zip
+          np2kai_libretro.license https://raw.githubusercontent.com/libretro/NP2kai/1ea561cd7fd62b33f4e7b3f1c2e30fc3e6089f28/LICENSE?name=.txt
+          uzem_libretro.so https://buildbot.libretro.com/nightly/linux/aarch64/latest/uzem_libretro.so.zip
+          uzem_libretro.license https://raw.githubusercontent.com/libretro/libretro-uzem/d991ee94547c8294abc1c4cb73d63116aa58b5bc/uzem.h?name=.txt
+          jaxe_libretro.so https://buildbot.libretro.com/nightly/linux/aarch64/latest/jaxe_libretro.so.zip
+          jaxe_libretro.license https://raw.githubusercontent.com/kurtjd/jaxe/c767afd785e01a15bcd575a2d93b737add82b675/LICENSE?name=.txt
+          x16emu_libretro.so https://buildbot.libretro.com/nightly/linux/aarch64/latest/x16emu_libretro.so.zip
+          x16emu_libretro.license https://raw.githubusercontent.com/X16Community/x16-emulator/15ebcbbf4529117a1101a783e6146b5b0dca7995/LICENSE?name=.txt
+          opera_libretro.so https://buildbot.libretro.com/nightly/linux/aarch64/latest/opera_libretro.so.zip
+          opera_libretro.license https://raw.githubusercontent.com/libretro/opera-libretro/973f5dd1b9a85b9631c837c3de91bfac976487c7/LICENSE?name=.txt
+          quasi88_libretro.so https://buildbot.libretro.com/nightly/linux/aarch64/latest/quasi88_libretro.so.zip
+          quasi88_libretro.license https://raw.githubusercontent.com/libretro/quasi88-libretro/f1a4c794db12206c8b399e95b3a4285ca3a05443/LICENSE?name=.txt
+          px68k_libretro.so https://buildbot.libretro.com/nightly/linux/aarch64/latest/px68k_libretro.so.zip
+          px68k_libretro.license https://raw.githubusercontent.com/libretro/px68k-libretro/d61c37ba7d744137642d0f871fd2296ac3337527/COPYING?name=.txt
+          snes9x2005_libretro.so https://buildbot.libretro.com/nightly/linux/aarch64/latest/snes9x2005_libretro.so.zip
+          snes9x2005_libretro.license https://raw.githubusercontent.com/libretro/snes9x2005/a79dfe9047e7fec58808aefe48ad2bf499c7af11/copyright?name=.txt
           LIST
           gh release upload '${{ inputs.release }}' ./* --clobber
